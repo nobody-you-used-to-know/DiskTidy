@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net481</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Prefer32Bit>false</Prefer32Bit>
+    <AssemblyName>DiskTidy</AssemblyName>
+    <RootNamespace>DiskTidy</RootNamespace>
+    <Version>1.1.0</Version>
+    <Product>DiskTidy</Product>
+    <AssemblyTitle>DiskTidy</AssemblyTitle>
+    <Description>Disk cleanup for Windows 11</Description>
+    <Company></Company>
+    <Copyright></Copyright>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\DiskTidy.ico</ApplicationIcon>
+    <StartupObject>DiskTidy.Program</StartupObject>
+    <DebugType>none</DebugType>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\strings.txt" LogicalName="strings.txt" />
+    <Resource Include="Assets\DiskTidy.ico" />
+    <Reference Include="System.ServiceProcess" />
+    <InternalsVisibleTo Include="DiskTidy.Shots" />
+  </ItemGroup>
+</Project>

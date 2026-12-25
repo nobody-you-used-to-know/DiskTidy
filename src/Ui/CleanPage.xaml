@@ -1,0 +1,110 @@
+<UserControl x:Class="DiskTidy.Ui.CleanPage" x:ClassModifier="internal" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:u="clr-namespace:DiskTidy.Ui" Focusable="False">
+  <UserControl.Resources>
+    <DataTemplate x:Key="Place">
+      <Grid Margin="0,1"><Grid.ColumnDefinitions><ColumnDefinition /><ColumnDefinition Width="90" /><ColumnDefinition Width="90" /></Grid.ColumnDefinitions>
+        <u:PathText TextElement.FontSize="12" Path="{Binding Path}" ToolTip="{Binding Path}" />
+        <TextBlock Grid.Column="1" Style="{StaticResource Soft}" Text="{Binding Files}" TextAlignment="Right" />
+        <TextBlock Grid.Column="2" Style="{StaticResource Soft}" Text="{Binding Size}" TextAlignment="Right" />
+      </Grid>
+    </DataTemplate>
+
+    <DataTemplate x:Key="Row">
+      <Border BorderBrush="{DynamicResource Divider}" BorderThickness="0,1,0,0" Margin="0,-1,0,0" Visibility="{Binding Visible, Converter={StaticResource Show}}">
+        <StackPanel>
+          <Grid Background="Transparent" MinHeight="56" MouseLeftButtonUp="RowClicked">
+            <Grid.ColumnDefinitions><ColumnDefinition Width="52" /><ColumnDefinition /><ColumnDefinition Width="Auto" /><ColumnDefinition Width="44" /></Grid.ColumnDefinitions>
+            <CheckBox IsChecked="{Binding On}" IsEnabled="{Binding CanCheck}" AutomationProperties.Name="{Binding Spoken}" HorizontalAlignment="Center" VerticalAlignment="Center" />
+            <StackPanel Grid.Column="1" VerticalAlignment="Center" Margin="0,8">
+              <TextBlock Text="{Binding Title}" TextTrimming="CharacterEllipsis" />
+              <TextBlock Text="{Binding About}" Foreground="{DynamicResource TextSoft}" FontSize="12" Margin="0,1,0,0">
+                <TextBlock.Style><Style TargetType="TextBlock"><Setter Property="TextTrimming" Value="CharacterEllipsis" /><Style.Triggers><DataTrigger Binding="{Binding Open}" Value="True"><Setter Property="TextWrapping" Value="Wrap" /></DataTrigger></Style.Triggers></Style></TextBlock.Style>
+              </TextBlock>
+            </StackPanel>
+            <StackPanel Grid.Column="2" Margin="16,0,0,0" VerticalAlignment="Center" HorizontalAlignment="Right">
+              <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                <TextBlock Style="{StaticResource Icon}" Text="&#xE73E;" FontSize="13" Margin="0,0,6,0" Foreground="{DynamicResource Good}" Visibility="{Binding Cleaned, Converter={StaticResource Show}}" />
+                <TextBlock Text="{Binding Amount}" FontWeight="{Binding AmountWeight}" Foreground="{DynamicResource Text}" TextAlignment="Right" />
+              </StackPanel>
+              <TextBlock Text="{Binding Note}" FontSize="12" TextAlignment="Right" MaxWidth="200" TextTrimming="CharacterEllipsis" Visibility="{Binding Note, Converter={StaticResource Show}}">
+                <TextBlock.Style><Style TargetType="TextBlock"><Setter Property="Foreground" Value="{DynamicResource Caution}" /><Style.Triggers><DataTrigger Binding="{Binding Calm}" Value="True"><Setter Property="Foreground" Value="{DynamicResource TextSoft}" /></DataTrigger></Style.Triggers></Style></TextBlock.Style>
+              </TextBlock>
+            </StackPanel>
+            <ToggleButton Grid.Column="3" IsChecked="{Binding Open}" Width="32" Height="32" HorizontalAlignment="Center" VerticalAlignment="Center" FocusVisualStyle="{StaticResource Focus}" ToolTip="{u:T row.details}" AutomationProperties.Name="{Binding SpokenDetails}">
+              <ToggleButton.Template><ControlTemplate TargetType="ToggleButton">
+                <Border x:Name="b" Background="Transparent" CornerRadius="4"><TextBlock x:Name="g" Style="{StaticResource Icon}" FontSize="12" Text="&#xE70D;" Foreground="{DynamicResource TextSoft}" HorizontalAlignment="Center" /></Border>
+                <ControlTemplate.Triggers><Trigger Property="IsMouseOver" Value="True"><Setter TargetName="b" Property="Background" Value="{DynamicResource SubtleHover}" /></Trigger><Trigger Property="IsChecked" Value="True"><Setter TargetName="g" Property="Text" Value="&#xE70E;" /></Trigger></ControlTemplate.Triggers>
+              </ControlTemplate></ToggleButton.Template>
+            </ToggleButton>
+          </Grid>
+          <StackPanel Margin="52,0,46,14" Visibility="{Binding Open, Converter={StaticResource Show}}">
+            <Grid Margin="0,0,0,8" Visibility="{Binding Caution, Converter={StaticResource Show}}"><Grid.ColumnDefinitions><ColumnDefinition Width="Auto" /><ColumnDefinition /></Grid.ColumnDefinitions>
+              <TextBlock Style="{StaticResource Icon}" FontSize="14" Text="&#xE7BA;" Foreground="{DynamicResource Caution}" Margin="0,1,8,0" VerticalAlignment="Top" />
+              <TextBlock Grid.Column="1" FontSize="12" Text="{Binding Caution}" TextWrapping="Wrap" />
+            </Grid>
+            <ItemsControl ItemsSource="{Binding Places}" ItemTemplate="{StaticResource Place}" Focusable="False" />
+            <TextBlock Style="{StaticResource Soft}" Text="{Binding More}" Margin="0,4,0,0" Visibility="{Binding More, Converter={StaticResource Show}}" />
+          </StackPanel>
+        </StackPanel>
+      </Border>
+    </DataTemplate>
+
+    <DataTemplate x:Key="Group">
+      <StackPanel Visibility="{Binding Visible, Converter={StaticResource Show}}">
+        <DockPanel><TextBlock DockPanel.Dock="Right" Style="{StaticResource Head}" FontWeight="Normal" Foreground="{DynamicResource TextSoft}" Margin="0,20,45,8" Text="{Binding Amount}" /><TextBlock Style="{StaticResource Head}" Text="{Binding Title}" AutomationProperties.HeadingLevel="Level2" /></DockPanel>
+        <Border Style="{StaticResource Card}" Visibility="{Binding Locked, Converter={StaticResource Show}}">
+          <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="36" /><ColumnDefinition /><ColumnDefinition Width="Auto" /></Grid.ColumnDefinitions>
+            <TextBlock Style="{StaticResource Icon}" FontSize="20" Text="&#xEA18;" />
+            <StackPanel Grid.Column="1" VerticalAlignment="Center"><TextBlock Text="{u:T unlock.title}" TextWrapping="Wrap" /><TextBlock Style="{StaticResource Soft}" Text="{u:T unlock.about}" Margin="0,1,0,0" /></StackPanel>
+            <Button Grid.Column="2" Margin="16,0,0,0" Content="{u:T do.unlock}" Click="Unlock" />
+          </Grid>
+        </Border>
+        <Border Style="{StaticResource Card}" Padding="0,1,0,0" ClipToBounds="True" Visibility="{Binding HasRows, Converter={StaticResource Show}}"><ItemsControl ItemsSource="{Binding Rows}" ItemTemplate="{StaticResource Row}" Focusable="False" /></Border>
+      </StackPanel>
+    </DataTemplate>
+  </UserControl.Resources>
+
+  <DockPanel>
+    <!-- actions stay in reach -->
+    <Border DockPanel.Dock="Bottom" BorderBrush="{DynamicResource CardLine}" BorderThickness="0,1,0,0" Padding="28,14">
+      <DockPanel LastChildFill="True">
+        <Button x:Name="CleanButton" DockPanel.Dock="Right" Style="{StaticResource AccentButton}" MinWidth="150" Margin="8,0,0,0" Click="CleanClicked" />
+        <Button x:Name="ScanButton" DockPanel.Dock="Right" MinWidth="120" Content="{u:T do.scan}" Click="ScanClicked" />
+        <TextBlock x:Name="Status" VerticalAlignment="Center" TextTrimming="CharacterEllipsis" Foreground="{DynamicResource TextSoft}" AutomationProperties.LiveSetting="Polite" />
+      </DockPanel>
+    </Border>
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto" Focusable="False" Foreground="{DynamicResource Text}">
+      <StackPanel MaxWidth="900" Margin="28,22,28,24">
+        <Border Style="{StaticResource Card}" Padding="22,18,22,20">
+          <StackPanel>
+            <Grid><Grid.ColumnDefinitions><ColumnDefinition /><ColumnDefinition Width="Auto" /></Grid.ColumnDefinitions>
+              <StackPanel>
+                <TextBlock TextWrapping="Wrap" AutomationProperties.HeadingLevel="Level1"><Run x:Name="Number" FontSize="48" FontWeight="SemiBold" FontFamily="{DynamicResource FontTitle}" /><Run x:Name="Gap" /><Run x:Name="Caption" FontSize="20" FontFamily="{DynamicResource FontTitle}" /></TextBlock>
+                <TextBlock x:Name="Under" Foreground="{DynamicResource TextSoft}" TextWrapping="Wrap" MinHeight="19" />
+              </StackPanel>
+              <StackPanel x:Name="PresetBox" Grid.Column="1" VerticalAlignment="Top" Margin="16,6,0,0">
+                <TextBlock x:Name="PresetLabel" Style="{StaticResource Soft}" Text="{u:T preset.label}" Margin="1,0,0,4" />
+                <ComboBox x:Name="Preset" MinWidth="170" SelectionChanged="PresetChanged" AutomationProperties.LabeledBy="{Binding ElementName=PresetLabel}" />
+              </StackPanel>
+            </Grid>
+            <Grid Margin="0,14,0,0" Height="8">
+              <u:StorageBar x:Name="Bar" UsedBrush="{DynamicResource MeterUsed}" PickBrush="{DynamicResource MeterPick}" Track="{DynamicResource MeterTrack}" />
+              <ProgressBar x:Name="Progress" Visibility="Collapsed" VerticalAlignment="Center" Maximum="1" />
+            </Grid>
+            <WrapPanel x:Name="Legend" Margin="0,10,0,0">
+              <StackPanel Orientation="Horizontal"><Border Width="10" Height="10" CornerRadius="2" Background="{DynamicResource MeterUsed}" VerticalAlignment="Center" Margin="0,0,7,0" /><TextBlock x:Name="LegendUsed" FontSize="12" Margin="0,0,20,0" /></StackPanel>
+              <StackPanel x:Name="PickEntry" Orientation="Horizontal"><Border Width="10" Height="10" CornerRadius="2" Background="{DynamicResource MeterPick}" VerticalAlignment="Center" Margin="0,0,7,0" /><TextBlock x:Name="LegendPick" FontSize="12" Margin="0,0,20,0" /></StackPanel>
+              <StackPanel Orientation="Horizontal"><Border Width="10" Height="10" CornerRadius="2" Background="{DynamicResource MeterTrack}" VerticalAlignment="Center" Margin="0,0,7,0" /><TextBlock x:Name="LegendFree" FontSize="12" /></StackPanel>
+            </WrapPanel>
+            <StackPanel x:Name="Result" Visibility="Collapsed" Margin="0,14,0,0">
+              <Border Background="{DynamicResource Divider}" Height="1" Margin="0,0,0,12" />
+              <DockPanel><Button x:Name="LogButton" DockPanel.Dock="Right" VerticalAlignment="Top" Content="{u:T do.details}" Click="ShowLog" /><TextBlock x:Name="ResultText" TextWrapping="Wrap" LineHeight="20" VerticalAlignment="Center" /></DockPanel>
+            </StackPanel>
+          </StackPanel>
+        </Border>
+        <ItemsControl x:Name="Groups" ItemTemplate="{StaticResource Group}" Focusable="False" />
+        <Button x:Name="EmptyButton" Style="{StaticResource LinkButton}" HorizontalAlignment="Left" Margin="-9,10,0,0" Click="ToggleEmpty" Visibility="Collapsed" />
+      </StackPanel>
+    </ScrollViewer>
+  </DockPanel>
+</UserControl>

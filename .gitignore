@@ -1,0 +1,12 @@
+# build output
+bin/
+obj/
+build/
+*.zip
+
+# the finished program belongs to the releases, and these are the files it saves next to itself
+/DiskTidy.exe
+/DiskTidy.ini
+/last-cleanup.log
+/scripts/
+/Registry backup/

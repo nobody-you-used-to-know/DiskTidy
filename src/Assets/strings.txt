@@ -1,0 +1,369 @@
+# key | English | Deutsch        ("\n" is a line break)
+
+# --- items of our own
+item.temp | Temporary files | Temporäre Dateien
+item.temp.about | Leftovers in your Temp folder that nothing has touched for {0}. Folders with a running program are left alone. | Reste in Ihrem Temp-Ordner, die {0} lang niemand angefasst hat. Ordner mit laufenden Programmen bleiben unberührt.
+item.crash | App crash reports | Absturzberichte von Apps
+item.crash.about | Reports and memory dumps that Windows saved when an app crashed more than {0} ago. | Berichte und Speicherabbilder von Abstürzen, die mehr als {0} her sind.
+item.store | Store app leftovers | Reste von Store-Apps
+item.store.about | Temporary files and web cache of apps from the Microsoft Store, older than {0}. | Temporäre Dateien und Webcache von Apps aus dem Microsoft Store, älter als {0}.
+item.bin | Recycle Bin | Papierkorb
+item.bin.about | Everything in the bin, on all drives. | Der gesamte Inhalt des Papierkorbs auf allen Laufwerken.
+item.bin.caution | You can't get these files back afterwards. | Diese Dateien lassen sich danach nicht wiederherstellen.
+item.browser.about | Saved pages, images and scripts from all profiles. Cookies, logins, history and open tabs stay. | Gespeicherte Seiten, Bilder und Skripte aller Profile. Cookies, Anmeldungen, Verlauf und offene Tabs bleiben.
+item.apps | App web caches | Webcaches von Apps
+item.apps.about | Web content that desktop apps such as Discord, Steam or Teams keep. Each app fetches it again when needed. | Webinhalte, die Desktop-Apps wie Discord, Steam oder Teams aufheben. Jede App lädt sie bei Bedarf neu.
+item.shader | Graphics driver cache | Cache des Grafiktreibers
+item.shader.about | Compiled shaders from the NVIDIA, AMD or Intel driver. | Übersetzte Shader des NVIDIA-, AMD- oder Intel-Treibers.
+item.shader.caution | Games may stutter the first time you start them afterwards. | Spiele können beim ersten Start danach ruckeln.
+item.dev | Developer package caches | Paket-Caches für Entwickler
+item.dev.about | Downloaded npm, pip, NuGet, Yarn and uv packages. | Heruntergeladene Pakete von npm, pip, NuGet, Yarn und uv.
+item.dev.caution | Projects download them again, so the next install needs an internet connection. | Projekte laden sie erneut, die nächste Installation braucht also Internet.
+item.systemp | Windows temporary files | Temporäre Dateien von Windows
+item.systemp.about | Leftovers in Windows' own Temp folders that nothing has touched for {0}. | Reste in den Temp-Ordnern von Windows, die {0} lang niemand angefasst hat.
+item.syslogs | Windows log files | Protokolldateien von Windows
+item.syslogs.about | Logs from Windows and its setup, older than {0}. Files still being written to stay. | Protokolle von Windows und seinem Setup, älter als {0}. Dateien, in die noch geschrieben wird, bleiben.
+item.kerneldumps | Live kernel reports | Live-Kernelberichte
+item.kerneldumps.about | Large memory snapshots that Windows takes when a driver or device misbehaves. | Große Speicherabbilder, die Windows bei Problemen mit Treibern oder Geräten anlegt.
+item.kerneldumps.caution | Only useful if you are looking into such a problem right now. | Nur nützlich, wenn Sie gerade ein solches Problem untersuchen.
+item.wudownload | Windows Update downloads | Downloads von Windows Update
+item.wudownload.about | Update files that Windows has downloaded. The update service is stopped for a moment. | Heruntergeladene Update-Dateien. Der Update-Dienst wird dafür kurz angehalten.
+item.wudownload.caution | An update that is waiting to be installed is downloaded again. | Ein Update, das auf die Installation wartet, wird erneut heruntergeladen.
+item.prefetch | Prefetch data | Prefetch-Daten
+item.prefetch.about | Notes Windows keeps to start your apps faster. | Notizen, mit denen Windows Ihre Apps schneller startet.
+item.prefetch.caution | Not worth it: it frees little, Windows tidies it by itself, and the next starts are slower. | Lohnt sich nicht: Es bringt wenig Platz, Windows räumt selbst auf, und die nächsten Starts dauern länger.
+item.print | Stuck print jobs | Hängende Druckaufträge
+item.print.about | Clears the print queue when a job won't go away. | Leert die Druckwarteschlange, wenn ein Auftrag nicht verschwindet.
+item.print.caution | Removes every waiting print job. | Entfernt alle wartenden Druckaufträge.
+item.recent | Recent files | Zuletzt verwendete Dateien
+item.recent.about | Shortcuts to files you opened lately. The files themselves and your pinned folders stay. | Verknüpfungen zu zuletzt geöffneten Dateien. Die Dateien selbst und angeheftete Ordner bleiben.
+item.run | Run box and address bar history | Verlauf von „Ausführen“ und Adressleiste
+item.run.about | What you typed into the Run box and File Explorer's address bar. | Was Sie in „Ausführen“ und in die Adressleiste des Explorers eingegeben haben.
+item.clipboard | Clipboard | Zwischenablage
+item.clipboard.about | What you copied last, and the Win+V history. Pinned entries stay. | Das zuletzt Kopierte und der Verlauf von Win+V. Angeheftete Einträge bleiben.
+item.dns | DNS cache | DNS-Cache
+item.dns.about | Remembered website addresses. Can help when a site has moved. | Gemerkte Adressen von Websites. Kann helfen, wenn eine Seite umgezogen ist.
+item.downloads | Old downloads | Alte Downloads
+item.downloads.about | Things in your Downloads folder that nothing has touched for {0}. | Inhalte Ihres Download-Ordners, die {0} lang niemand angefasst hat.
+item.downloads.caution | They go to the Recycle Bin, so you can get them back. The space is free once you empty the bin. | Sie kommen in den Papierkorb und lassen sich zurückholen. Der Platz wird frei, sobald Sie ihn leeren.
+
+# --- Windows' own cleanup plug-ins
+win.Internet Cache Files | Windows web cache | Webcache von Windows
+win.Internet Cache Files.about | Web content saved by older apps and parts of Windows. | Webinhalte, die ältere Apps und Teile von Windows gespeichert haben.
+win.Offline Pages Files | Offline web pages | Offline-Webseiten
+win.Offline Pages Files.about | Pages that Internet Explorer saved for reading offline. | Seiten, die der Internet Explorer zum Offline-Lesen gespeichert hat.
+win.Thumbnail Cache | Thumbnails | Miniaturansichten
+win.Thumbnail Cache.about | Small previews of your pictures, videos and documents. | Kleine Vorschaubilder Ihrer Bilder, Videos und Dokumente.
+win.Thumbnail Cache.caution | Folders with many pictures open more slowly until the previews are made again. | Ordner mit vielen Bildern öffnen langsamer, bis die Vorschauen neu erstellt sind.
+win.D3D Shader Cache | DirectX shader cache | DirectX-Shadercache
+win.D3D Shader Cache.about | Compiled shaders that games and apps reuse. | Übersetzte Shader, die Spiele und Apps wiederverwenden.
+win.D3D Shader Cache.caution | Games may stutter the first time you start them afterwards. | Spiele können beim ersten Start danach ruckeln.
+win.Temporary Sync Files | Media Player sync files | Synchronisierungsdateien des Media Players
+win.Temporary Sync Files.about | Converted copies that Windows Media Player made for portable devices. | Umgewandelte Kopien, die der Windows Media Player für tragbare Geräte erstellt hat.
+win.Feedback Hub Archive log files | Feedback Hub logs | Protokolle des Feedback-Hubs
+win.Feedback Hub Archive log files.about | Copies of diagnostic logs from feedback you sent to Microsoft. | Kopien von Diagnoseprotokollen aus Feedback, das Sie an Microsoft gesendet haben.
+win.Update Cleanup | Windows Update cleanup | Windows Update-Bereinigung
+win.Update Cleanup.about | Old versions of system files, and old updates that Windows' own cleanup leaves behind. Takes several minutes. The newest Windows update usually can't be uninstalled afterwards. | Alte Fassungen von Systemdateien und alte Updates, die Windows' eigene Bereinigung liegen lässt. Dauert einige Minuten. Das neueste Windows-Update lässt sich danach meist nicht mehr deinstallieren.
+win.Delivery Optimization Files | Delivery Optimization files | Übermittlungsoptimierungsdateien
+win.Delivery Optimization Files.about | Downloaded updates that Windows keeps to share with other PCs. | Heruntergeladene Updates, die Windows zum Teilen mit anderen PCs aufhebt.
+win.Windows Error Reporting Files | Error reports | Fehlerberichte
+win.Windows Error Reporting Files.about | Error reports and feedback files that were sent or are waiting to be sent. | Fehlerberichte und Feedbackdateien, die gesendet wurden oder noch warten.
+win.Windows Defender | Microsoft Defender leftovers | Reste von Microsoft Defender
+win.Windows Defender.about | Files Defender no longer needs. Protection and quarantine stay as they are. | Dateien, die Defender nicht mehr braucht. Schutz und Quarantäne bleiben, wie sie sind.
+win.Setup Log Files | Setup logs | Setupprotokolle
+win.Setup Log Files.about | Logs written while Windows was being set up. | Protokolle aus der Einrichtung von Windows.
+win.Active Setup Temp Folders | Installer temp folders | Temporäre Installationsordner
+win.Active Setup Temp Folders.about | Folders old Microsoft installers left behind. | Ordner, die alte Microsoft-Installationsprogramme zurückgelassen haben.
+win.Content Indexer Cleaner | Old search index files | Alte Suchindexdateien
+win.Content Indexer Cleaner.about | Leftovers of the search index of earlier Windows versions. | Reste des Suchindexes früherer Windows-Versionen.
+win.Downloaded Program Files | Downloaded program files | Heruntergeladene Programmdateien
+win.Downloaded Program Files.about | Old ActiveX controls and Java applets. | Alte ActiveX-Steuerelemente und Java-Applets.
+win.RetailDemo Offline Content | Store demo content | Demo-Inhalte für Geschäfte
+win.RetailDemo Offline Content.about | Videos and samples for PCs on display in shops. | Videos und Beispiele für Ausstellungsgeräte in Geschäften.
+win.System error memory dump files | System crash dumps | Speicherabbilder von Systemabstürzen
+win.System error memory dump files.about | Full memory dumps from blue screens. | Vollständige Speicherabbilder von Bluescreens.
+win.System error memory dump files.caution | Keep them if you are still looking for the cause of a crash. | Behalten Sie sie, wenn Sie noch nach der Ursache eines Absturzes suchen.
+win.System error minidump files | Small system crash dumps | Kleine Speicherabbilder von Systemabstürzen
+win.System error minidump files.about | Short crash records from blue screens. | Kurze Absturzaufzeichnungen von Bluescreens.
+win.System error minidump files.caution | Keep them if you are still looking for the cause of a crash. | Behalten Sie sie, wenn Sie noch nach der Ursache eines Absturzes suchen.
+win.Windows Upgrade Log Files | Upgrade logs | Upgradeprotokolle
+win.Windows Upgrade Log Files.about | Logs from upgrading to a newer Windows version. | Protokolle vom Upgrade auf eine neuere Windows-Version.
+win.Windows Upgrade Log Files.caution | They help to find out why an upgrade failed. | Sie helfen herauszufinden, warum ein Upgrade gescheitert ist.
+win.Windows Reset Log Files | Reset logs | Protokolle vom Zurücksetzen
+win.Windows Reset Log Files.about | Logs from resetting or refreshing this PC. | Protokolle vom Zurücksetzen oder Auffrischen dieses PCs.
+win.Diagnostic Data Viewer database files | Diagnostic data copy | Kopie der Diagnosedaten
+win.Diagnostic Data Viewer database files.about | A local copy of diagnostic data for the Diagnostic Data Viewer app. | Eine lokale Kopie der Diagnosedaten für die App „Diagnosedaten-Viewer“.
+win.BranchCache | BranchCache | BranchCache
+win.BranchCache.about | Files shared with other PCs in a company network. | Dateien, die mit anderen PCs im Firmennetz geteilt werden.
+win.Language Pack | Unused language files | Ungenutzte Sprachdateien
+win.Language Pack.about | Language resources Windows considers unused. | Sprachdateien, die Windows für ungenutzt hält.
+win.Language Pack.caution | If you need a language again, Windows has to download it. | Brauchen Sie eine Sprache wieder, muss Windows sie herunterladen.
+win.Device Driver Packages | Old drivers | Alte Treiber
+win.Device Driver Packages.about | Earlier versions of drivers that have since been replaced. | Frühere Fassungen von Treibern, die inzwischen ersetzt wurden.
+win.Device Driver Packages.caution | You can't roll a driver back afterwards. | Treiber lassen sich danach nicht mehr auf die vorige Version zurücksetzen.
+win.Previous Installations | Previous Windows version | Vorherige Windows-Version
+win.Previous Installations.about | The Windows.old folder from the last upgrade. | Der Ordner Windows.old vom letzten Upgrade.
+win.Previous Installations.caution | You can't go back to the earlier version, and files still stored in there are lost. | Sie können nicht zur früheren Version zurück, und Dateien, die noch darin liegen, gehen verloren.
+win.Temporary Setup Files | Windows setup files | Windows-Setupdateien
+win.Temporary Setup Files.about | Files used to install a new Windows version. | Dateien zum Installieren einer neuen Windows-Version.
+win.Temporary Setup Files.caution | Leave them if an upgrade is waiting to be installed. | Lassen Sie sie liegen, wenn ein Upgrade auf die Installation wartet.
+win.Upgrade Discarded Files | Files set aside by an upgrade | Beim Upgrade beiseitegelegte Dateien
+win.Upgrade Discarded Files.about | Files an upgrade could not move to the new Windows version. | Dateien, die ein Upgrade nicht in die neue Windows-Version übernehmen konnte.
+win.Upgrade Discarded Files.caution | Some of your own files could be among them. Look first. | Es können eigene Dateien darunter sein. Sehen Sie vorher nach.
+win.Windows ESD installation files | Windows reset files | Dateien zum Zurücksetzen von Windows
+win.Windows ESD installation files.about | Used by "Reset this PC". | Werden von „Diesen PC zurücksetzen“ verwendet.
+win.Windows ESD installation files.caution | Without them, a reset needs installation media or a download. | Ohne sie braucht das Zurücksetzen ein Installationsmedium oder einen Download.
+win.Old ChkDsk Files | Recovered file fragments | Wiederhergestellte Dateifragmente
+win.Old ChkDsk Files.about | Pieces of files that the disk check found and saved. | Dateiteile, die die Datenträgerprüfung gefunden und gesichert hat.
+win.Old ChkDsk Files.caution | They may contain parts of files you lost. | Sie können Teile verlorener Dateien enthalten.
+win.User file versions | File History copies | Kopien des Dateiversionsverlaufs
+win.User file versions.about | Copies waiting to be moved to your File History drive. | Kopien, die auf Ihr Laufwerk für den Dateiversionsverlauf warten.
+win.User file versions.caution | These are backups of your own files. | Das sind Sicherungen Ihrer eigenen Dateien.
+
+# --- why something was not deleted
+guard.unresolved | the path is incomplete or uses an unknown variable | der Pfad ist unvollständig oder enthält eine unbekannte Variable
+guard.network | network folders are never cleaned | Netzwerkordner werden nie aufgeräumt
+guard.root | this would empty a whole drive | das würde ein ganzes Laufwerk leeren
+guard.system | Windows needs this folder | Windows braucht diesen Ordner
+guard.keep | this folder holds much more than junk | dieser Ordner enthält weit mehr als Datenmüll
+guard.programs | this belongs to an installed program | das gehört zu einem installierten Programm
+guard.appdata | it could hold settings or data of an app | hier können Einstellungen oder Daten einer App liegen
+guard.personal | it could hold your own files | hier können eigene Dateien liegen
+guard.registry | Windows needs this registry key | Windows braucht diesen Registrierungsschlüssel
+problem.link | the path leads through a link | der Pfad führt über eine Verknüpfung
+problem.denied | no permission | keine Berechtigung
+problem.open | it could not be opened | es ließ sich nicht öffnen
+problem.inuse | in use by a program | von einem Programm verwendet
+problem.running | the app is open | die App ist geöffnet
+problem.timeout | a command took too long | ein Befehl hat zu lange gedauert
+problem.handler | Windows could not clean this | Windows konnte das nicht aufräumen
+problem.helper | The helper process ended unexpectedly. | Der Hilfsprozess wurde unerwartet beendet.
+problem.declined | administrator rights were not given | keine Administratorrechte erteilt
+problem.restart | Windows needs a restart first | Windows braucht erst einen Neustart
+problem.finish | a restart will finish this | ein Neustart schließt das ab
+problem.kept | Windows kept an old update | Windows hat ein altes Update behalten
+problem.space | Not enough free space. | Nicht genug freier Speicherplatz.
+
+# --- window
+app.tagline | Free up space, carefully | Platz schaffen, mit Bedacht
+nav.clean | Clean up | Aufräumen
+nav.space | Save more space | Mehr Platz sparen
+nav.scripts | Scripts | Skripte
+nav.settings | Settings | Einstellungen
+group.windows | Windows | Windows
+group.browsers | Browsers | Browser
+group.apps | Apps | Apps
+group.system | System files | Systemdateien
+group.privacy | Privacy | Privatsphäre
+group.personal | Your own files | Eigene Dateien
+group.scripts | Your scripts | Eigene Skripte
+hero.ready | can be freed | können frei werden
+hero.scanning | Checking your PC | Ihr PC wird geprüft
+hero.nothing | Nothing selected | Nichts ausgewählt
+hero.clean | All clean | Alles sauber
+hero.stopped | Check stopped | Prüfung angehalten
+hero.stopped.about | Check again to see everything. | Prüfen Sie erneut, um alles zu sehen.
+hero.freed | freed | frei geworden
+hero.cleaning | Cleaning up | Es wird aufgeräumt
+hero.found | {0} found in total | {0} insgesamt gefunden
+drive.name | Drive {0} | Laufwerk {0}
+drive.used | Other files {0} | Andere Dateien {0}
+drive.pick | Selected {0} | Ausgewählt {0}
+drive.free | Free {0} of {1} | Frei {0} von {1}
+preset.label | Selection | Auswahl
+preset.recommended | Recommended | Empfohlen
+preset.thorough | Thorough | Gründlich
+preset.none | Nothing | Nichts
+preset.custom | Custom | Eigene
+preset.recommended.about | Only things nobody will miss | Nur, was niemand vermisst
+preset.thorough.about | Also caches and logs that cost a little when gone | Auch Caches und Protokolle, deren Fehlen etwas kostet
+do.scan | Check again | Neu prüfen
+do.clean | Clean up | Aufräumen
+do.cancel | Cancel | Abbrechen
+do.close | Close | Schließen
+do.details | Details | Details
+do.unlock | Check system files | Systemdateien prüfen
+unlock.title | System files need your permission | Systemdateien brauchen Ihre Erlaubnis
+unlock.about | Windows asks once. After that, updates, logs and old drivers are checked too. | Windows fragt einmal. Danach werden auch Updates, Protokolle und alte Treiber geprüft.
+unlock.no | Permission was not given, so system files stay unchecked. | Ohne Erlaubnis bleiben Systemdateien ungeprüft.
+row.busy | Checking | Wird geprüft
+row.nothing | Nothing to clean | Nichts aufzuräumen
+row.not | Not cleaned | Nicht aufgeräumt
+row.unchecked | Not checked | Nicht geprüft
+row.locked | Needs permission | Braucht Erlaubnis
+row.nospace | No space gained | Bringt keinen Platz
+row.unknown | Size unknown | Größe unbekannt
+row.failed | Couldn't be checked | Prüfung nicht möglich
+row.open | {0} is open | {0} ist geöffnet
+row.opens | {0} are open | {0} sind geöffnet
+row.freed | Freed {0} | {0} frei geworden
+row.done | Done | Erledigt
+row.left | {0} left in place | {0} verblieben
+row.inuse | {0} still in use | {0} noch in Gebrauch
+row.stayed | {0} could not be removed | {0} nicht entfernbar
+row.keeps | {0} kept by Windows | {0} behält Windows
+row.keeps.more | Windows doesn't let go of the rest. Later updates build on it, or Windows refused to remove it. It does no harm. | Den Rest gibt Windows nicht her. Spätere Updates bauen darauf auf, oder Windows hat das Entfernen abgelehnt. Er schadet nicht.
+row.restart | {0} after a restart | {0} nach einem Neustart
+row.restart.more | An update is waiting for a restart. Until then Windows refuses every cleanup. | Ein Update wartet auf einen Neustart. Bis dahin lehnt Windows jede Bereinigung ab.
+row.updates | Windows assumes 190 MB for every old update. How much it really was is known after cleaning. | Windows setzt für jedes alte Update pauschal 190 MB an. Wie viel es wirklich war, steht erst nach dem Aufräumen fest.
+row.windows | Windows' own cleaner finds and removes these files, so there is no list. | Das finden und entfernen die Aufräumfunktionen von Windows selbst, daher gibt es keine Liste.
+row.kept | Another {0} is newer than {1} and stays. | Weitere {0} sind jünger als {1} und bleiben.
+row.recent | {0} is newer than {1} | {0} sind jünger als {1}
+row.recent.more | In the settings you can choose after how many days temporary files may go. | In den Einstellungen legen Sie fest, nach wie vielen Tagen temporäre Dateien weg dürfen.
+row.more | and {0} more | und {0} weitere
+row.files.one | {0} file | {0} Datei
+row.files.many | {0} files | {0} Dateien
+row.partial | Part of it can't be read without permission, so there may be more. | Ein Teil lässt sich ohne Erlaubnis nicht lesen, es kann also mehr sein.
+row.details | Show details | Details anzeigen
+row.commands | Runs these commands: | Führt diese Befehle aus:
+row.refused | Left out for safety: | Aus Sicherheitsgründen ausgelassen:
+empty.show.one | Show {0} item with nothing to clean | {0} Eintrag ohne Fund anzeigen
+empty.show.many | Show {0} items with nothing to clean | {0} Einträge ohne Fund anzeigen
+empty.hide | Hide items with nothing to clean | Einträge ohne Fund ausblenden
+bar.selected.one | {0} item selected | {0} Eintrag ausgewählt
+bar.selected.many | {0} items selected | {0} Einträge ausgewählt
+bar.scanning | Checking {0} of {1} | {0} von {1} geprüft
+bar.last | Still checking {0} | Noch in Prüfung: {0}
+bar.left | Checking what is left | Es wird geprüft, was übrig ist
+bar.cleaning | Cleaning {0} | {0} wird aufgeräumt
+bar.stopping | Stopping | Wird angehalten
+bar.stopping.windows | Stopping as soon as Windows has finished this step | Hält an, sobald Windows diesen Schritt beendet hat
+result.title | {0} freed | {0} frei geworden
+result.none | Nothing was removed | Es wurde nichts entfernt
+result.drive | {0} now has {1} free. | Auf {0} sind jetzt {1} frei.
+result.gain | {0} now has {1} free, {2} more than before. | Auf {0} sind jetzt {1} frei, {2} mehr als vorher.
+result.skipped.one | {0} file stayed because it was in use or protected. | {0} Datei blieb, weil sie in Gebrauch oder geschützt war.
+result.skipped.many | {0} files stayed because they were in use or protected. | {0} Dateien blieben, weil sie in Gebrauch oder geschützt waren.
+result.declined | System files were left alone because permission was not given. | Systemdateien blieben unberührt, weil die Erlaubnis fehlte.
+result.cancelled | Stopped before the end. | Vorzeitig angehalten.
+result.log | What happened | Was passiert ist
+
+# --- old updates
+update.replaced | {0}, replaced by {1} | {0}, ersetzt durch {1}
+update.removing | Removing the old update {0} | Das alte Update {0} wird entfernt
+update.cleaning | Windows is removing old versions of system files | Windows entfernt alte Fassungen von Systemdateien
+
+# --- questions
+open.title | Close these apps? | Diese Apps schließen?
+open.text | Their caches can only be cleaned while they are closed. DiskTidy asks each app to close, so you can still save your work. | Ihre Caches lassen sich nur aufräumen, wenn sie geschlossen sind. DiskTidy bittet jede App, sich zu beenden, Sie können also noch speichern.
+open.close | Close and clean | Schließen und aufräumen
+open.skip | Skip these apps | Diese Apps auslassen
+open.closing | Waiting for apps to close | Warten, bis Apps geschlossen sind
+open.stayed | {0} did not close and was left out. | {0} wurde nicht beendet und ausgelassen.
+sure.title | Clean these too? | Diese auch aufräumen?
+sure.text | This can't be undone, or it can affect files you care about. | Das lässt sich nicht rückgängig machen oder kann Dateien betreffen, die Ihnen wichtig sind.
+sure.yes | Yes, clean them | Ja, aufräumen
+sure.no | Leave them out | Auslassen
+approve.title | Allow these scripts to run as administrator? | Diese Skripte als Administrator ausführen?
+approve.text | This is everything they will do with administrator rights: | Das ist alles, was sie mit Administratorrechten tun:
+approve.yes | Run them | Ausführen
+approve.no | Don't run | Nicht ausführen
+approve.deletes | Deletes {0} | Löscht {0}
+approve.empties | Empties {0} | Leert {0}
+approve.runs | Runs {0} | Führt aus: {0}
+stop.title | Stop cleaning? | Aufräumen anhalten?
+stop.text | What was removed stays removed. The rest is left alone. | Entferntes bleibt entfernt. Der Rest wird nicht angefasst.
+stop.yes | Stop and close | Anhalten und schließen
+stop.no | Keep going | Weitermachen
+busy.title | Windows is still working on this | Windows arbeitet noch daran
+busy.text | Interrupting it could leave system files half done. You can minimize the window and carry on with something else. | Ein Abbruch könnte Systemdateien halbfertig zurücklassen. Sie können das Fenster minimieren und weiterarbeiten.
+
+# --- save more space
+space.intro | Bigger changes that Windows itself offers. Each one can be switched back unless it says otherwise. | Größere Änderungen, die Windows selbst anbietet. Jede lässt sich zurücknehmen, wenn nichts anderes dabeisteht.
+space.checking | Checking | Wird geprüft
+space.working | Working on it. This can take a while. | In Arbeit. Das kann eine Weile dauern.
+space.done | Done. {0} more free space. | Erledigt. {0} mehr freier Platz.
+space.done0 | Done. | Erledigt.
+space.restart | Restart Windows to finish. | Zum Abschluss Windows neu starten.
+space.failed | Windows reported a problem (code {0}). | Windows hat ein Problem gemeldet (Code {0}).
+space.output | Show what Windows said | Meldung von Windows anzeigen
+hib.title | Hibernation file | Ruhezustandsdatei
+hib.about | Windows writes your open programs here for hibernation and fast startup. | Hier legt Windows Ihre offenen Programme für den Ruhezustand und den Schnellstart ab.
+hib.on | Uses {0} | Belegt {0}
+hib.off | Hibernation is off, no space used | Ruhezustand ist aus, kein Platz belegt
+hib.note | "Smaller file" keeps fast startup but removes Hibernate from the power menu. "Turn off" removes both. | „Kleinere Datei“ behält den Schnellstart, entfernt aber den Ruhezustand aus dem Menü. „Ausschalten“ entfernt beides.
+hib.reduce | Smaller file | Kleinere Datei
+hib.disable | Turn off | Ausschalten
+hib.enable | Turn on | Einschalten
+compact.title | Compress Windows (CompactOS) | Windows komprimieren (CompactOS)
+compact.about | Stores Windows' own files compressed. Your files and apps are not changed. | Speichert die Dateien von Windows komprimiert. Ihre Dateien und Apps ändern sich nicht.
+compact.on | Windows is compressed | Windows ist komprimiert
+compact.off | Windows is not compressed | Windows ist nicht komprimiert
+compact.note | Takes 10 to 20 minutes on most PCs. Worth it on small drives; on large ones you will hardly notice. | Dauert auf den meisten PCs 10 bis 20 Minuten. Lohnt sich bei kleinen Laufwerken, bei großen fällt es kaum auf.
+compact.do | Compress | Komprimieren
+compact.undo | Undo compression | Komprimierung aufheben
+store.title | Windows component store | Windows-Komponentenspeicher
+store.about | The WinSxS folder keeps every system file and older versions of it. File Explorer shows it far too large. | Der Ordner WinSxS enthält alle Systemdateien und ältere Fassungen davon. Der Explorer zeigt ihn viel zu groß an.
+store.unknown | Not analyzed yet | Noch nicht analysiert
+store.state | Really uses {0}, of which backups {1} | Belegt wirklich {0}, davon Sicherungen {1}
+store.yes | Windows recommends a cleanup | Windows empfiehlt eine Bereinigung
+store.no | Windows sees no need for a cleanup | Windows hält keine Bereinigung für nötig
+store.analyze | Analyze | Analysieren
+store.clean | Clean up | Bereinigen
+store.reset | Also give up uninstalling updates | Auch auf das Deinstallieren von Updates verzichten
+store.reset.note | Frees a little more, but installed updates can then no longer be uninstalled. This can't be undone. | Bringt etwas mehr, aber installierte Updates lassen sich dann nicht mehr deinstallieren. Das ist endgültig.
+store.reset.ask | Give up uninstalling updates? | Auf das Deinstallieren von Updates verzichten?
+storage.title | Windows storage settings | Speichereinstellungen von Windows
+storage.about | Uninstall large apps, move them to another drive, or let Windows tidy up by itself. | Große Apps deinstallieren, auf ein anderes Laufwerk verschieben oder Windows selbst aufräumen lassen.
+storage.open | Open | Öffnen
+
+# --- scripts
+scripts.intro | Your Cleanmgr+ scripts (.csc) work here. Ticked ones run with a cleanup. | Ihre Cleanmgr+-Skripte (.csc) funktionieren hier. Angehakte laufen beim Aufräumen mit.
+scripts.add | Add scripts | Skripte hinzufügen
+scripts.import | Import from Cleanmgr+ | Aus Cleanmgr+ übernehmen
+scripts.folder | Open folder | Ordner öffnen
+scripts.none | No scripts yet | Noch keine Skripte
+scripts.none.about | Add single .csc files, or take over the scripts and selection of your existing Cleanmgr+. | Fügen Sie einzelne .csc-Dateien hinzu oder übernehmen Sie Skripte und Auswahl aus Ihrem Cleanmgr+.
+scripts.admin | Administrator | Administrator
+scripts.commands | Runs commands | Führt Befehle aus
+scripts.asks | Asks first | Fragt vorher
+scripts.view | View | Ansehen
+scripts.remove | Remove | Entfernen
+scripts.rules | {0} steps | {0} Schritte
+scripts.refused.one | {0} step is blocked because it would harm Windows or your files. | {0} Schritt ist gesperrt, weil er Windows oder Ihren Dateien schaden würde.
+scripts.refused.many | {0} steps are blocked because they would harm Windows or your files. | {0} Schritte sind gesperrt, weil sie Windows oder Ihren Dateien schaden würden.
+scripts.pick | Choose Cleanmgr+.exe | Cleanmgr+.exe auswählen
+import.title | Cleanmgr+ taken over | Cleanmgr+ übernommen
+import.scripts.one | {0} script copied. | {0} Skript kopiert.
+import.scripts.many | {0} scripts copied. | {0} Skripte kopiert.
+import.selection | Your ticks were carried over. | Ihre Häkchen wurden übernommen.
+import.left | Left unticked, because they delete more than caches: | Nicht angehakt, weil sie mehr als Caches löschen:
+import.own | Left unticked, because DiskTidy has its own item for them: | Nicht angehakt, weil DiskTidy dafür einen eigenen Eintrag hat:
+import.unchanged | Your Cleanmgr+ folder was not changed. | Ihr Cleanmgr+-Ordner wurde nicht verändert.
+import.wrong | No scripts were found next to that file. | Neben dieser Datei wurden keine Skripte gefunden.
+
+# --- settings
+set.look | Appearance | Aussehen
+set.theme | Theme | Design
+set.theme.system | Same as Windows | Wie Windows
+set.theme.light | Light | Hell
+set.theme.dark | Dark | Dunkel
+set.language | Language | Sprache
+set.cleaning | Cleaning | Aufräumen
+set.temp | Keep recent temporary files | Neue temporäre Dateien behalten
+set.temp.about | Installers and open programs may still need them. | Installationsprogramme und offene Programme brauchen sie vielleicht noch.
+set.days.one | {0} day | {0} Tag
+set.days.many | {0} days | {0} Tage
+set.downloads | Downloads count as old after | Downloads gelten als alt nach
+set.empty | Always show items with nothing to clean | Einträge ohne Fund immer anzeigen
+set.after | Run after a cleanup | Nach dem Aufräumen ausführen
+set.after.about | A program or command line, for example a script of yours. Leave empty for none. | Ein Programm oder eine Befehlszeile, zum Beispiel ein eigenes Skript. Leer lassen für nichts.
+set.about | About | Info
+set.about.text | DiskTidy {0}. An independent program that reads Cleanmgr+ scripts. It is not made or endorsed by the authors of Cleanmgr+ or by Microsoft. | DiskTidy {0}. Ein unabhängiges Programm, das Cleanmgr+-Skripte liest. Es stammt nicht von den Autoren von Cleanmgr+ oder von Microsoft und wird von ihnen nicht unterstützt.
+set.private | Nothing leaves this PC: no telemetry, no update check, no network access. | Nichts verlässt diesen PC: keine Telemetrie, keine Updateprüfung, kein Netzwerkzugriff.
+set.folder | Settings and logs | Einstellungen und Protokolle
+
+# --- log
+log.deleted | {0}: {1} files, {2} | {0}: {1} Dateien, {2}
+log.refused | Left alone: {0} ({1}) | Nicht angefasst: {0} ({1})
+log.skipped | Skipped {0} ({1}) | {0} übersprungen ({1})
+log.regkey | Registry key removed: {0} (backup: {1}) | Registrierungsschlüssel entfernt: {0} (Sicherung: {1})
+log.nobackup | The registry key could not be backed up, so it was kept. | Der Registrierungsschlüssel ließ sich nicht sichern und wurde deshalb behalten.
+log.timeout | Stopped after 10 minutes: {0} | Nach 10 Minuten abgebrochen: {0}
+log.running | {0} is open, its cache was left alone. | {0} ist geöffnet, der Cache wurde nicht angefasst.
+log.handler | {0}: {1} | {0}: {1}
+log.problem | Problem: {0} | Problem: {0}
+log.update.gone | Old update removed: {0} | Altes Update entfernt: {0}
+log.update.failed | Windows did not remove this old update: {0} (code {1}) | Windows hat dieses alte Update nicht entfernt: {0} (Code {1})
+log.update.cleaned | Windows removed old versions of system files | Windows hat alte Fassungen von Systemdateien entfernt
+log.recycled | {0} files moved to the Recycle Bin | {0} Dateien in den Papierkorb verschoben

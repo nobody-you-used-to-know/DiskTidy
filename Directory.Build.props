@@ -1,0 +1,11 @@
+<Project>
+  <!-- No generated .config files. Nothing here needs one, and their long names break the build in a folder with a long path. -->
+  <PropertyGroup>
+    <AutoGenerateBindingRedirects>false</AutoGenerateBindingRedirects>
+    <GenerateSupportedRuntime>false</GenerateSupportedRuntime>
+  </PropertyGroup>
+  <!-- Optional: set the environment variable DISKTIDY_OBJ to keep intermediate build files out of this folder. -->
+  <PropertyGroup Condition="'$(DISKTIDY_OBJ)' != ''">
+    <BaseIntermediateOutputPath>$(DISKTIDY_OBJ)\$(MSBuildProjectName)\</BaseIntermediateOutputPath>
+  </PropertyGroup>
+</Project>

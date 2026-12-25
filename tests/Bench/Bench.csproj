@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Compares ways to measure a folder (only reads) and to delete sample files of its own. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net481</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Prefer32Bit>false</Prefer32Bit>
+    <AssemblyName>DiskTidy.Bench</AssemblyName>
+    <RootNamespace>DiskTidy.Bench</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\src\Core\**\*.cs" LinkBase="Core" />
+    <EmbeddedResource Include="..\..\src\Assets\strings.txt" LogicalName="strings.txt" />
+    <Reference Include="System.ServiceProcess" />
+  </ItemGroup>
+</Project>

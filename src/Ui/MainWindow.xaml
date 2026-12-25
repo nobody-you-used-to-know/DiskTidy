@@ -1,0 +1,30 @@
+<Window x:Class="DiskTidy.Ui.MainWindow" x:ClassModifier="internal" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:u="clr-namespace:DiskTidy.Ui"
+        Title="DiskTidy" Width="1080" Height="780" MinWidth="760" MinHeight="520" WindowStartupLocation="CenterScreen" UseLayoutRounding="True" Icon="pack://application:,,,/DiskTidy;component/Assets/DiskTidy.ico"
+        Foreground="{DynamicResource Text}" FontFamily="{DynamicResource Font}" FontSize="14" Background="{DynamicResource Window}" TextOptions.TextFormattingMode="Ideal">
+  <Grid>
+    <Grid x:Name="Main">
+      <Grid.ColumnDefinitions><ColumnDefinition Width="216" /><ColumnDefinition /></Grid.ColumnDefinitions>
+      <DockPanel Margin="8,10,8,10" LastChildFill="False">
+        <RadioButton x:Name="NavClean" DockPanel.Dock="Top" Style="{StaticResource Nav}" Tag="&#xEA99;" Content="{u:T nav.clean}" IsChecked="True" Checked="Go" />
+        <RadioButton x:Name="NavSpace" DockPanel.Dock="Top" Style="{StaticResource Nav}" Tag="&#xEDA2;" Content="{u:T nav.space}" Checked="Go" />
+        <RadioButton x:Name="NavScripts" DockPanel.Dock="Top" Style="{StaticResource Nav}" Tag="&#xE943;" Content="{u:T nav.scripts}" Checked="Go" />
+        <RadioButton x:Name="NavSettings" DockPanel.Dock="Bottom" Style="{StaticResource Nav}" Tag="&#xE713;" Content="{u:T nav.settings}" Checked="Go" />
+      </DockPanel>
+      <Border Grid.Column="1" Background="{DynamicResource Layer}" BorderBrush="{DynamicResource CardLine}" BorderThickness="1,1,0,0" CornerRadius="8,0,0,0">
+        <ContentControl x:Name="Page" x:FieldModifier="internal" Focusable="False" />
+      </Border>
+    </Grid>
+
+    <!-- questions appear on top of the window -->
+    <Grid x:Name="Overlay" Background="{DynamicResource Smoke}" Visibility="Collapsed" KeyboardNavigation.TabNavigation="Cycle" KeyboardNavigation.DirectionalNavigation="Contained">
+      <Border Background="{DynamicResource Popup}" BorderBrush="{DynamicResource ControlLine}" BorderThickness="1" CornerRadius="8" MaxWidth="560" MinWidth="380" Margin="32" HorizontalAlignment="Center" VerticalAlignment="Center">
+        <Border.Effect><DropShadowEffect BlurRadius="32" ShadowDepth="8" Direction="270" Opacity="0.35" /></Border.Effect>
+        <DockPanel>
+          <Border DockPanel.Dock="Bottom" BorderBrush="{DynamicResource Divider}" BorderThickness="0,1,0,0" Padding="20,14" Background="{DynamicResource SubtlePress}" CornerRadius="0,0,8,8"><StackPanel x:Name="AskButtons" Orientation="Horizontal" HorizontalAlignment="Right" /></Border>
+          <TextBlock x:Name="AskTitle" DockPanel.Dock="Top" FontFamily="{DynamicResource FontTitle}" FontSize="20" FontWeight="SemiBold" TextWrapping="Wrap" Margin="24,20,24,0" />
+          <ScrollViewer VerticalScrollBarVisibility="Auto" Margin="24,10,11,18" Focusable="False" Foreground="{DynamicResource Text}"><ContentControl x:Name="AskBody" Focusable="False" Margin="0,0,13,0" /></ScrollViewer>
+        </DockPanel>
+      </Border>
+    </Grid>
+  </Grid>
+</Window>

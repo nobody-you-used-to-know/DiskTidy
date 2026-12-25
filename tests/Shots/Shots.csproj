@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Renders the window with made-up numbers to PNG files, to check the look without touching the desktop. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net481</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Prefer32Bit>false</Prefer32Bit>
+    <AssemblyName>DiskTidy.Shots</AssemblyName>
+    <RootNamespace>DiskTidy.Shots</RootNamespace>
+    <ApplicationManifest>..\..\src\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup><Reference Include="System.Drawing" /><ProjectReference Include="..\..\src\DiskTidy.csproj" /></ItemGroup>
+</Project>
